@@ -1,0 +1,50 @@
+{
+  "title": "Elevated errors on POST /orders",
+  "events": [
+    {
+      "service": "inventory",
+      "kind": "deploy",
+      "age_s": 570,
+      "text": "Release v2.8.1 rolled out"
+    },
+    {
+      "service": "inventory",
+      "kind": "metric",
+      "age_s": 90,
+      "name": "cpu_pct",
+      "value": 46
+    },
+    {
+      "service": "inventory",
+      "kind": "log",
+      "age_s": 38,
+      "text": "retry after timeout"
+    },
+    {
+      "service": "checkout",
+      "kind": "span",
+      "age_s": 28,
+      "text": "POST /orders returned 503"
+    },
+    {
+      "service": "checkout",
+      "kind": "metric",
+      "age_s": 24,
+      "name": "pool_pct",
+      "value": 99
+    },
+    {
+      "service": "checkout",
+      "kind": "log",
+      "age_s": 19,
+      "text": "database clients waiting"
+    },
+    {
+      "service": "inventory",
+      "kind": "metric",
+      "age_s": 1600,
+      "name": "disk_pct",
+      "value": 99
+    }
+  ]
+}

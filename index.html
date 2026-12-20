@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TracePilot · Investigations</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><strong><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M2 22h9l6-17 7 30 6-18 3 5h6" fill="none" stroke="currentColor" stroke-width="4"/></svg>TracePilot</strong><span>LOCAL &nbsp; / &nbsp; READ ONLY</span></header>
+<main><div class="bar"><h1>Investigations</h1><div><button id="import">Import JSON</button> <button id="demo">+ Simulate incident</button></div></div>
+<div id="notice" role="alert"></div>
+<div class="layout"><aside><h2>Recent incidents</h2><nav></nav></aside>
+<section id="detail" aria-live="polite"><h3>Start an investigation</h3><p>Simulate a failure across five services or import an alert with sanitized telemetry.</p></section></div>
+<footer>TracePilot &nbsp; / &nbsp; Evidence stays on this host. Verify hypotheses before remediation.</footer></main>
+<dialog><form><h2>Import incident</h2><p>Paste a sanitized alert matching example.json.</p><textarea required aria-label="Alert JSON"></textarea><div><button type="button" id="cancel">Cancel</button> <button id="submit">Investigate</button></div></form></dialog>
+</body></html>
